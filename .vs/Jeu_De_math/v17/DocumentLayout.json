@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oxole\\source\\repos\\ProjetLearn\\Jeu_De_math\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82DAC4D6-5AF1-4BF4-BBA1-C29203176779}|Jeu_De_math\\Jeu_De_math.csproj|c:\\users\\oxole\\source\\repos\\projetlearn\\jeu_de_math\\jeu_de_math\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82DAC4D6-5AF1-4BF4-BBA1-C29203176779}|Jeu_De_math\\Jeu_De_math.csproj|solutionrelative:jeu_de_math\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\oxole\\source\\repos\\ProjetLearn\\Jeu_De_math\\Jeu_De_math\\Program.cs",
+              "RelativeDocumentMoniker": "Jeu_De_math\\Program.cs",
+              "ToolTip": "C:\\Users\\oxole\\source\\repos\\ProjetLearn\\Jeu_De_math\\Jeu_De_math\\Program.cs",
+              "RelativeToolTip": "Jeu_De_math\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:07:26.72Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

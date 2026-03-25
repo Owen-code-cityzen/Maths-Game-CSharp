@@ -1,0 +1,14 @@
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\Jeu_De_math.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\Jeu_De_math.AssemblyInfoInputs.cache
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\Jeu_De_math.AssemblyInfo.cs
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\Jeu_De_math.csproj.CoreCompileInputs.cache
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\bin\Debug\net8.0\Jeu_De_math.exe
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\bin\Debug\net8.0\Jeu_De_math.deps.json
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\bin\Debug\net8.0\Jeu_De_math.runtimeconfig.json
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\bin\Debug\net8.0\Jeu_De_math.dll
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\bin\Debug\net8.0\Jeu_De_math.pdb
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\Jeu_De_math.dll
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\refint\Jeu_De_math.dll
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\Jeu_De_math.pdb
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\Jeu_De_math.genruntimeconfig.cache
+C:\Users\oxole\source\repos\ProjetLearn\Jeu_De_math\Jeu_De_math\obj\Debug\net8.0\ref\Jeu_De_math.dll
